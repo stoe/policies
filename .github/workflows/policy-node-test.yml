@@ -52,7 +52,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Check repository dependency graph
-        uses: actions/dependency-review-action@v5.0.0
+        uses: actions/dependency-review-action@v5.0.1
         if: ${{ github.event_name == 'pull_request' &&
           steps.visibility.outputs.isPrivate == 'false' }}
 
